@@ -1,8 +1,8 @@
 # Hi 👋, I'm Amit Yadav
 
-🚀 Passionate Full Stack Developer (Frontend Focused)
-💻 Skilled in React.js, JavaScript, Node.js & Modern Web Technologies
-🎯 Building scalable web apps & clean UI experiences
+🚀 Full Stack Developer (Frontend Focused)
+💻 Skilled in building scalable web applications with modern technologies
+🎯 Passionate about clean UI, performance optimization & real-time systems
 
 ---
 
@@ -18,7 +18,7 @@ Node.js • Express.js
 
 ### 🗄️ Database
 
-MongoDB • PostgreSQL • SQL
+MongoDB • PostgreSQL • SQL • Mongoose
 
 ### 🛠️ Tools & Platforms
 
@@ -26,31 +26,65 @@ Git • GitHub • Postman • JIRA • VS Code • ChatGPT • Cursor • GitHu
 
 ### 🔥 Other Skills
 
-REST APIs • JWT • Redux Toolkit • WebSockets • Puppeteer
+REST APIs • JWT Authentication • Redux Toolkit • WebSockets • Puppeteer • JSON
 
 ---
 
 ## 🔥 Projects
 
-### 🟢 Real-Time Chat App (Talkzzy)
+### 🟢 Signboard Company UI
 
-* 💬 Live chat using Socket.IO
-* 🔐 JWT Authentication
-* ⚡ Zustand for state management
-* ☁️ Cloudinary for media upload
+* Built a responsive UI using HTML, CSS, JavaScript, and React.js
+* Developed reusable and scalable frontend components
+* Implemented interactive features to enhance user experience
+* Followed modern UI/UX design principles for a professional interface
 
-### 🎬 Video Sharing Platform
+**Tech:** React.js, HTML5, CSS3, JavaScript, Node.js, Vercel
 
-* 📦 Full backend (Node.js + Express + MongoDB)
-* 🔐 Auth system with JWT
-* ☁️ Cloudinary integration
-* 🏗️ MVC architecture
+---
+
+### 💬 Real-Time Chat App (Talkzy)
+
+* Developed a full-stack chat application with real-time messaging using Socket.IO
+* Implemented secure authentication with JWT
+* Built REST APIs using Express.js and MongoDB
+* Enabled 1-to-1 real-time communication via WebSockets
+* Used Zustand for state management and Cloudinary for media uploads
+* Deployed on Render (backend) and Vercel (frontend)
+
+**Tech:** React.js, Node.js, Express.js, MongoDB, Zustand, Socket.IO, Cloudinary, JWT
+
+---
 
 ### 🛒 E-Commerce Website
 
-* 🛍️ Cart & Checkout features
-* ⚡ Optimized performance
-* 🎨 Clean UI with React
+* Developed an e-commerce platform with cart and checkout functionality
+* Optimized performance for faster loading and better UX
+* Integrated REST APIs for dynamic data handling
+
+**Tech:** React.js, JavaScript, CSS, REST APIs
+
+---
+
+## 🎓 Education
+
+🎓 B.Tech in Computer Science (Artificial Intelligence)
+Pranveer Singh Institute of Technology (2025)
+CGPA: 6.3
+
+---
+
+## 🏆 Achievements
+
+* ⭐ HackerRank: Problem Solving (3⭐), Python (3⭐), C (4⭐)
+* 📜 Certified in HTML, CSS, JavaScript, React (Infosys)
+
+---
+
+## 🌐 Connect with Me
+
+* 💼 LinkedIn: https://www.linkedin.com/in/amit-yadav-43570025a/
+* 📧 Email: [amityadav201017@gmail.com](mailto:amityadav201017@gmail.com)
 
 ---
 
@@ -67,20 +101,6 @@ REST APIs • JWT • Redux Toolkit • WebSockets • Puppeteer
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amit123-07&layout=compact&theme=tokyonight" />
 </p>
-
----
-
-## 🏆 Achievements
-
-* ⭐ Hackerrank: Problem Solving (3⭐), Python (3⭐), C (4⭐)
-* 📜 Certified in HTML, CSS, JavaScript, React (Infosys)
-
----
-
-## 🌐 Connect with me
-
-* 💼 LinkedIn: https://www.linkedin.com/in/amit-yadav-43570025a/
-* 📧 Email: [amityadav201017@gmail.com](mailto:amityadav201017@gmail.com)
 
 ---
 
